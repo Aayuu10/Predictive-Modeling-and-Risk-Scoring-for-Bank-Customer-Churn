@@ -217,8 +217,6 @@ Specify your license here, for example:
 MIT License
 ```
 
-or link to `LICENSE` if you add one.
-
 ---
 
 ## 🙌 Acknowledgments
